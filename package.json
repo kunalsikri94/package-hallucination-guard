@@ -28,7 +28,7 @@
     "pypi",
     "cli"
   ],
-  "author": "",
+  "author": "Kunal Sikri",
   "license": "MIT",
   "engines": {
     "node": ">=18"
