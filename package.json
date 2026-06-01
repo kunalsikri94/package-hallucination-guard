@@ -1,0 +1,44 @@
+{
+  "name": "package-hallucination-guard",
+  "version": "0.1.0",
+  "description": "Detect hallucinated, deprecated, renamed, or suspiciously new npm and PyPI packages in codebases.",
+  "type": "module",
+  "bin": {
+    "phg": "bin/phg.js",
+    "package-hallucination-guard": "bin/phg.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check bin/phg.js && node --check src/*.js && node --check test/*.test.js",
+    "check": "npm run lint && npm test"
+  },
+  "keywords": [
+    "security",
+    "supply-chain",
+    "dependencies",
+    "packages",
+    "hallucination",
+    "npm",
+    "pypi",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kunalsikri94/package-hallucination-guard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kunalsikri94/package-hallucination-guard/issues"
+  },
+  "homepage": "https://github.com/kunalsikri94/package-hallucination-guard#readme"
+}
